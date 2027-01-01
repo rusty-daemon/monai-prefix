@@ -212,7 +212,7 @@ jobs:
           esac
           say "Scan window: $(label "$policy"), $from"
       - id: assay
-        uses: ferralon-ai/ferralon-assay@0cd22c484115c09389f9902c26ab3c0ead5d099d
+        uses: ferralon-ai/ferralon-assay@deab187ae35bb748e0a92b5f673ae0d2ee177ce5
         with:
           scanner-version: ${{ inputs.scanner_version || 'v0.6.0' }}
           # Links this repository's scans to your Ferralon console. It reads the job's
